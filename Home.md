@@ -1,1 +1,1 @@
-Welcome to the Jahtirekisteri_Eero wiki!
+Welcome to the Jahtirekisteri wiki!
